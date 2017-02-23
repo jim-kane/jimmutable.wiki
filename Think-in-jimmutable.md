@@ -75,7 +75,8 @@ Imagine, dear reader, that you are coding a new class `BookUtils` and it impleme
 
 As you start to code this function, all seems well... 
 
-`static public boolean isTitlePalindrome(Book book)
+```java
+static public boolean isTitlePalindrome(Book book)
 {
 
      return new StringBuilder(book.getSimpleTitle()).reverse().toString().equals(book.getSimpleTitle());
