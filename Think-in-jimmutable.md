@@ -52,6 +52,22 @@ You probably have already stopped thinking, and this is a good thing!  You know,
 3.)  If the field is not set, then the function will return `default_value` to you
 4.)  The function won't take any significant amount of resources to execute, and won't do anything too bad (throw an exception etc.)
 
+# Complicated functions
+
+Ok, so, what if I want to write a function that is truely complicated.  Something like, for a book, examine the text and tell me if the book is in iambic pentameter (note: for the  record, I have no idea how to implement this function).  In that case, the function signature will have the word `Complex` in it.  For example:
+
+`Boolean getComplexIsIambicPentameter(Boolean default_value)`
+
+or
+
+`Boolean computeComplexIsIambicPentameterByExaminingProse(Boolean default_value)`
+
+What do we know when we see Complex?
+
+1.)  This function requires some thought
+2.)  It might take a while to run
+3.)  It might not work -- when it does not work, it will return `default_value`
+
 
 
 
