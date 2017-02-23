@@ -4,5 +4,5 @@ jimmutable is both a lightweight library and a "way of thinking" that is intende
 
 # Features
 
-* *No code serialization* -- Most classes your write will have "free" serialization to XML, JSON and Java Source Code
-* *Don't make me think* -- jimmutable lays down simple, safe, easy to code "patterns" that save you mental effort and let you focus on your application logic
+* **No code serialization** -- Most classes your write will have "free" serialization to XML, JSON and Java Source Code
+* **Don't make me think** -- jimmutable saves you mental energy by laying down simple, easy to follow patterns that are designed to make the error free writing of code easy
