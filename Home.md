@@ -1,1 +1,1 @@
-Welcome to the jimmutable wiki!
+# About `jimmutable`
