@@ -16,57 +16,13 @@ Now, sure, you can go and read the JavaDoc for the function.  Maybe the author w
 
 jimmutable is designed to be used "in the heat of battle".  You know, you have your tunes blaring in your headphones and you are cranking out code.  You are getting things done!  You don't have time to check no stinking error conditions, you have sh!t to do!  jimmutable is great for this because code written in this style is written with a commitment never to make you think.  This is achieved by **always** following a pattern.  One of jimmutable's patterns is that the error behavior of a method will always be trivially understandable from its method signature (which you can't help but see from autocomplete in eclipse while you are pounding klocs (thousands of lines of code) out.
 
-# Method signature conventions
+# How to think in jimmutable
 
-In jimmutable, if you see a method signature like this:
+1.  Method signatures that tell you (most) everything you need to know about how a function works
+2.  Throw unchecked exceptions when the truly unusual happens
+3.  Immutable objects make life easy and code safe
 
-`String prettyPrintXML(String unformatted_xml)`
 
-Then it means: do you worst.  No matter what you give me as an argument: `null`, JavaScript, the complete text of war an peace, whatever, I will work and give you the right answer.  I hope it is immediately obvious to you, dear reader, that the `prettyPrintXML` function does not have a snowballs chance in hell of being this rugged.  As a result, it has a method signature of 
-
-`String prettyPrintXML(String xml, String default_value)`
-
-(You can see it yourself, it is a real function in `JavaCodeUtils`)
-
-What does a signature like this mean?  It means, give me *anything* you want for `xml`.  I will *try* to pretty print it.  If I can't make this happen (hey, I can't pretty print the text of war a peace) I will return `default_value`.  I won't throw an exception (checked or unchecked).  I won't print a bunch of a garbage to System.out.  I will, simply, return `default_value`
-
-# Conventions for getters
-
-Imagine that you have a jimmutable class, `Book`.  This is shockingly easy to imagine as there is, in fact, a `Book` class implemented in `org.kane.base.examples`, but I digress.  A `Book` has  several fields, one of which is title.  As we might expect, `Book` implements a method to get the title.  Its signature is as follows:
-
-`String getSimpleTitle()`
-
-Whenever you see a `getSimpleXXX` in jimmutable, you know a couple of things:
-
-1. A non-null value will always be returned
-2. Nothing too bad can happen (no exceptions, infinte loops, many seconds of computation, etc.)
-
-Now, some books have an ISBN (International Standard Book Number) (Yes, virginia, there are books in the world that _do not_ have a ISBN).  The method to get ISBN, therefore, looks like this:
-
-`String getOptionalISBN(String default_value)`
-
-You probably have already stopped thinking, and this is a good thing!  You know, intuitively, what this means.  For the record, I will share with you that, whenever you see `getOptionalXXX` in jimmutable:
-
-1.)  The field you are getting may be set, or it might be unset
-2.)  If the field is set, then the function will, trivially, return the value to you
-3.)  If the field is not set, then the function will return `default_value` to you
-4.)  The function won't take any significant amount of resources to execute, and won't do anything too bad (throw an exception etc.)
-
-# Complicated functions
-
-Ok, so, what if I want to write a function that is truely complicated.  Something like, for a book, examine the text and tell me if the book is in iambic pentameter (note: for the  record, I have no idea how to implement this function).  In that case, the function signature will have the word `Complex` in it.  For example:
-
-`Boolean getComplexIsIambicPentameter(Boolean default_value)`
-
-or
-
-`Boolean computeComplexIsIambicPentameterByExaminingProse(Boolean default_value)`
-
-What do we know when we see Complex?
-
-1.)  This function requires some thought
-2.)  It might take a while to run
-3.)  It might not work -- when it does not work, it will return `default_value`
 
 # Dealing with the truely unusual
 
