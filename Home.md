@@ -1,1 +1,1 @@
-# About `jimmutable`
+# About jimmutable
