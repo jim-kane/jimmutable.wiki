@@ -14,7 +14,21 @@ Now, sure, you can go and read the JavaDoc for the function.  Maybe the author w
 
 # A better way
 
-jimmutable is designed to be used "in the heat of battle".  You know, you have your tunes blaring in your headphones and you are cranking out code.  You are getting things done!  You don't have time to check no stinking error conditions, you have sh!t to do!  jimmutable is great for this because code written in this style is written with a commitment never to make you think.  This is achieved by **always** following a pattern.  One such pattern is that the behavior of a method should be trivially understandable from its method signature (which you can't help but see from autocomplete in eclipse while you are pounding klocs (thousands of lines of code) out.
+jimmutable is designed to be used "in the heat of battle".  You know, you have your tunes blaring in your headphones and you are cranking out code.  You are getting things done!  You don't have time to check no stinking error conditions, you have sh!t to do!  jimmutable is great for this because code written in this style is written with a commitment never to make you think.  This is achieved by **always** following a pattern.  One of jimmutable's patterns is that the error behavior of a method will always be trivially understandable from its method signature (which you can't help but see from autocomplete in eclipse while you are pounding klocs (thousands of lines of code) out.
+
+# Method signature conventions
+
+In jimmutable, if you see a method signature like this:
+
+`String prettyPrintXML(String unformatted_xml)`
+
+Then it means: do you worst.  No matter what you give me as an argument: `null`, JavaScript, the complete text of war an peace, whatever, I will work and give you the right answer.  I hope it is immediately obvious to you, dear reader, that the `prettyPrintXML` function does not have a snowballs chance in hell of being this rugged.  As a result, it has a method signature of 
+
+`String prettyPrintXML(String xml, String default_value)`
+
+(You can see it yourself, it is a real function in `JavaCodeUtils`)
+
+
 
 
 
