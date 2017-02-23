@@ -12,6 +12,10 @@ How does this happen?  I think a simple example will help shed light on things. 
 
 Now, sure, you can go and read the JavaDoc for the function.  Maybe the author will have been good enough to clearly document the error conditions.  Maybe not, so... ctrl click in eclipse and onto the source code... DOH!  I don't have the source jar installed.  Ok... ummm... well, lets write a short little program to test it... BLAM!  One match burned.
 
+# A better way
+
+jimmutable is designed to be used "in the heat of battle".  You know, you have your tunes blaring in your headphones and you are cranking out code.  You are getting things done!  You don't have time to check no stinking error conditions, you have sh!t to do!  jimmutable is great for this because code written in this style is written with a commitment never to make you think.  This is achieved by **always** following a pattern.  One such pattern is that the behavior of a method should be trivially understandable from its method signature (which you can't help but see from autocomplete in eclipse while you are pounding klocs (thousands of lines of code) out.
+
 
 
 
