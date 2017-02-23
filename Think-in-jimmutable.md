@@ -18,7 +18,7 @@ jimmutable is designed to be used "in the heat of battle".  You know, you have y
 
 # How to think in jimmutable
 
-1.  Method signatures that tell you (most) everything you need to know about how a function works
+1.  [Method signatures that tell you (most) everything you need to know about how a function works](/jim-kane/jimmutable/wiki/Method-signatures-in-jimmutable)
 2.  Throw unchecked exceptions when the truly unusual happens
 3.  Immutable objects make life easy and code safe
 
