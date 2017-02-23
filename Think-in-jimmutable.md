@@ -81,7 +81,8 @@ static public boolean isTitlePalindrome(Book book)
 
      return new StringBuilder(book.getSimpleTitle()).reverse().toString().equals(book.getSimpleTitle());
 
-}```
+}
+```
 
 Ahh, but now you have a problem.  What if, just what if, some jerk decides to pass in a `null` book.  This is, to put it mildly, super crazy unlikely.  Its probably only going to happen in development etc. and its going to make our code dumb to always have to have a default value etc. for such an edge case.  Don't worry -- in this case, jimmutable uses unchecked exceptions to "get those jerks right back".  Here is how you code this:
 
