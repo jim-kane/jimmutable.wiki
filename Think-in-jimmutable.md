@@ -28,7 +28,18 @@ Then it means: do you worst.  No matter what you give me as an argument: `null`,
 
 (You can see it yourself, it is a real function in `JavaCodeUtils`)
 
-What does a signature like this mean?  It means, give me *anything* you want for `xml`.  I will *try* to pretty print it.  If I can't make this happen (hey, I can't pretty print the text of war a peace) I will return `default_value`.  I won't throw an exception (checked or unchecked).  I won't print a bunch of a garbage to the console.  I will, simply, return `default_value`
+What does a signature like this mean?  It means, give me *anything* you want for `xml`.  I will *try* to pretty print it.  If I can't make this happen (hey, I can't pretty print the text of war a peace) I will return `default_value`.  I won't throw an exception (checked or unchecked).  I won't print a bunch of a garbage to System.out.  I will, simply, return `default_value`
+
+# Conventions for getters
+
+Imagine that you have a jimmutable class, `Book`.  This is shockingly easy to imagine as there is, in fact, a `Book` class implemented in `org.kane.base.examples`, but I digress.  A `Book` has  several fields, one of which is title.  As we might expect, `Book` implements a method to get the title.  Its signature is as follows:
+
+`String getSimpleTitle()`
+
+Whenever you see a `getSimpleXXX` in jimmutable, you know a couple of things:
+
+1. A non-null value will always be returned
+2. Nothing too bad can happen (no exceptions, infinte loops, many seconds of computation, etc.)
 
 
 
