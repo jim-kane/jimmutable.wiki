@@ -28,6 +28,8 @@ Then it means: do you worst.  No matter what you give me as an argument: `null`,
 
 (You can see it yourself, it is a real function in `JavaCodeUtils`)
 
+What does a signature like this mean?  It means, give me *anything* you want for `xml`.  I will *try* to pretty print it.  If I can't make this happen (hey, I can't pretty print the text of war a peace) I will return `default_value`.  I won't throw an exception (checked or unchecked).  I won't print a bunch of a garbage to the console.  I will, simply, return `default_value`
+
 
 
 
