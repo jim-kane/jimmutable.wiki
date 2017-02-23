@@ -8,6 +8,10 @@ How does this happen?  I think a simple example will help shed light on things. 
 
 `String prettyPrintXML(String unformatted_xml)`
 
+ What is so hard about that?  Well, let me ask you something, based on that method signature, what does `prettyPrintXML` do if the input is `null`?  What does it do if `unformatted_xml` is not a valid XML document?  Does it throw an unchecked exception?  If so, which one(s)?  Does it simply return its input?  It is, actually, a touch of a puzzle.  
+
+Now, sure, you can go and read the JavaDoc for the function.  Maybe the author will have been good enough to clearly document the error conditions.  Maybe not, so... ctrl click in eclipse and onto the source code... DOH!  I don't have the source jar installed.  Ok... ummm... well, lets write a short little program to test it... BLAM!  One match burned.
+
 
 
 
