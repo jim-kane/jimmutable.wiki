@@ -41,6 +41,17 @@ Whenever you see a `getSimpleXXX` in jimmutable, you know a couple of things:
 1. A non-null value will always be returned
 2. Nothing too bad can happen (no exceptions, infinte loops, many seconds of computation, etc.)
 
+Now, some books have an ISBN (International Standard Book Number) (Yes, virginia, there are books in the world that _do not_ have a ISBN).  The method to get ISBN, therefore, looks like this:
+
+`String getOptionalISBN(String default_value)`
+
+You probably have already stopped thinking, and this is a good thing!  You know, intuitively, what this means.  For the record, I will share with you that, whenever you see `getOptionalXXX` in jimmutable:
+
+1.)  The field you are getting may be set, or it might be unset
+2.)  If the field is set, then the function will, trivially, return the value to you
+3.)  If the field is not set, then the function will return `default_value` to you
+4.)  The function won't take any significant amount of resources to execute, and won't do anything too bad (throw an exception etc.)
+
 
 
 
