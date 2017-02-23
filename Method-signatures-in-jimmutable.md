@@ -1,3 +1,7 @@
+# Don't make me think
+
+One of the core principles of jimmutable is that a method's signature should tell you everything you need to know to safely use it.  Read on to see how this works.
+
 # Method signature conventions
 
 In jimmutable, if you see a method signature like this:
