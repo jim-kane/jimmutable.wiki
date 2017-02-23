@@ -6,7 +6,9 @@ If you accept this state of affairs as being consistent with the human condition
 
 How does this happen?  I think a simple example will help shed light on things.  Imagine, if you will, a function whose purpose is to pretty print (neatly indent etc.) XML.  Outside of jimmutable, one common method signature for such a function might be:
 
-<String prettyPrintXML(String unformatted_xml)>
+`String prettyPrintXML(String unformatted_xml)`
+
+
 
 
 
