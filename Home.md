@@ -6,3 +6,5 @@ jimmutable is both a lightweight library and a "way of thinking" that is intende
 
 * **No code serialization** -- Most classes your write will have "free" serialization to XML, JSON and Java Source Code
 * **Don't make me think** -- jimmutable saves you mental energy by laying down simple, easy to follow patterns that are designed to make the error free writing of code easy
+* **Easy Unit Tests** -- jimmutable embraces unit testing at a root level and facilitates the easy creation of unit tests.  Of particular importance is the easy creation of unit tests for serialization (always a sore point)
+* **Performance** -- Speed and low memory footprint are a central part of the design
