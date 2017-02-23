@@ -68,6 +68,10 @@ What do we know when we see Complex?
 2.)  It might take a while to run
 3.)  It might not work -- when it does not work, it will return `default_value`
 
+# Dealing with the truely unusual
+
+Imagine, dear reader, that you are coding a new class `BookUtils` and it implements a function that checks to see if the title of a book is a palindrome (the same spelled forward or backward) (For example, Seveneves by Neal Stephenson, ISBN 0062334514)
+
 
 
 
