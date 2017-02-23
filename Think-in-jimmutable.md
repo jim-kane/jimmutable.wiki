@@ -72,6 +72,14 @@ What do we know when we see Complex?
 
 Imagine, dear reader, that you are coding a new class `BookUtils` and it implements a function that checks to see if the title of a book is a palindrome (the same spelled forward or backward) (For example, Seveneves by Neal Stephenson, ISBN 0062334514)
 
+As you start to code this function, all seems well... 
+
+`static public boolean isTitlePalindrome(Book book)
+{
+
+     return new StringBuilder(book.getSimpleTitle()).reverse().toString().equals(book.getSimpleTitle());
+
+}
 
 
 
